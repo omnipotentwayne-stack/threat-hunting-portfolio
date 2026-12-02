@@ -1,0 +1,8 @@
+proclist = NEW process [
+    {"name": "cmd.exe", "pid": "123"},
+    {"name": "explorer.exe", "pid": "99"},
+    {"name": "firefox.exe", "pid": "201"},
+    {"name": "chrome.exe", "pid": "205"}
+]
+browsers = GET process FROM proclist WHERE [process:name IN ('firefox.exe','chrome.exe')]
+DISP browsers ATTR name, pid
