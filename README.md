@@ -52,7 +52,7 @@ tools-and-commands.md
 
 ## Notes
 
-- Third-party IP addresses, hostnames and bucket names in report 05 have been redacted and its reconnaissance screenshots blurred. All reconnaissance was passive (search engines and public listings); no system was accessed.
+- All reconnaissance in report 05 was passive, using public search engines and listings (Shodan, Censys, ZoomEye, GrayHatWarfare); no system was accessed.
 - Report 04 is a scenario exercise; the hosts and numbers in it are not from a real incident.
 - Student ID has been removed from all reports.
 - AI tools were used for language editing, as acknowledged in each report.
